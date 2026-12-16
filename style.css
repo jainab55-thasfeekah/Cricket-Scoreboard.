@@ -1,0 +1,180 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101b32;
+    color: white;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    padding: 30px 15px;
+    background: #0b1426;
+    border-bottom: 3px solid #d5ad62;
+}
+
+header h1 {
+    color: #d5ad62;
+    font-size: 32px;
+}
+
+header p {
+    margin-top: 8px;
+    color: #faf6ed;
+}
+
+main {
+    width: 90%;
+    max-width: 650px;
+    margin: 40px auto;
+}
+
+.setup, .scoreboard {
+    background: #192943;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 25px #0005;
+}
+
+h2 {
+    color: #d5ad62;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #d5ad62;
+    border-radius: 8px;
+    background: #101b32;
+    color: white;
+    font-size: 16px;
+}
+
+button {
+    background: #d5ad62;
+    color: #101b32;
+    border: none;
+    padding: 13px 20px;
+    margin: 7px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    background: #f0cb82;
+}
+
+.setup button {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.match-title {
+    margin-bottom: 25px;
+}
+
+.match-title span {
+    color: #b8c8dd;
+}
+
+.score {
+    background: #101b32;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.score h1 {
+    font-size: 55px;
+    color: #d5ad62;
+}
+
+.score p {
+    margin-top: 10px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.stats div {
+    background: #243954;
+    padding: 18px;
+    border-radius: 10px;
+}
+
+.stats h3 {
+    color: #d5ad62;
+    margin-bottom: 10px;
+}
+
+.buttons {
+    margin: 20px 0;
+}
+
+.buttons button {
+    min-width: 65px;
+    font-size: 18px;
+}
+
+.wicket {
+    background: #e05252;
+    color: white;
+}
+
+.extra {
+    background: #77b6a0;
+}
+
+.history {
+    background: #101b32;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 15px 0;
+    overflow-wrap: anywhere;
+}
+
+.result {
+    color: #d5ad62;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.hidden {
+    display: none;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #b8c8dd;
+}
+
+@media(max-width: 480px) {
+    main {
+        width: 94%;
+    }
+
+    .score h1 {
+        font-size: 42px;
+    }
+
+    .setup, .scoreboard {
+        padding: 20px 12px;
+    }
+}
