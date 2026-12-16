@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Arena | Scoreboard Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🏏 CRICKET ARENA</h1>
+    <p>Cricket Scoreboard Simulator</p>
+</header>
+
+<main>
+    <section class="setup" id="setup">
+        <h2>Create New Match</h2>
+
+        <input type="text" id="team1" placeholder="Enter Team 1 Name">
+        <input type="text" id="team2" placeholder="Enter Team 2 Name">
+
+        <input type="number" id="overs" placeholder="Number of Overs" min="1" max="50">
+
+        <button onclick="startMatch()">START MATCH</button>
+    </section>
+
+    <section class="scoreboard hidden" id="scoreboard">
+
+        <div class="match-title">
+            <h2 id="matchName"></h2>
+            <span id="innings">1st INNINGS</span>
+        </div>
+
+        <div class="score">
+            <h1 id="runs">0/0</h1>
+            <p id="oversDisplay">Overs: 0.0</p>
+        </div>
+
+        <div class="stats">
+            <div>
+                <h3>Run Rate</h3>
+                <p id="runRate">0.00</p>
+            </div>
+
+            <div>
+                <h3>Target</h3>
+                <p id="target">-</p>
+            </div>
+        </div>
+
+        <h3>UPDATE SCORE</h3>
+
+        <div class="buttons">
+            <button onclick="addRuns(0)">0</button>
+            <button onclick="addRuns(1)">1</button>
+            <button onclick="addRuns(2)">2</button>
+            <button onclick="addRuns(3)">3</button>
+            <button onclick="addRuns(4)">4</button>
+            <button onclick="addRuns(6)">6</button>
+            <button class="wicket" onclick="addWicket()">W</button>
+            <button class="extra" onclick="addExtra('wide')">WD</button>
+            <button class="extra" onclick="addExtra('noball')">NB</button>
+            <button class="extra" onclick="addExtra('bye')">BYE</button>
+        </div>
+
+        <h3>LAST BALLS</h3>
+        <div id="history" class="history">No balls yet</div>
+
+        <div id="result" class="result"></div>
+
+        <button id="nextInnings" class="hidden"
+                onclick="startSecondInnings()">
+            START SECOND INNINGS
+        </button>
+
+        <button id="reset" onclick="location.reload()">
+            NEW MATCH
+        </button>
+    </section>
+</main>
+
+<footer>
+    <p>Cricket Arena © 2026 | Score Every Run!</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
